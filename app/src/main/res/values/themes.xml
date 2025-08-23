@@ -1,9 +1,21 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-        <style name="Theme.HisabBook" parent="Theme.Material3.DayNight.NoActionBar">
-            <item name="android:navigationBarColor">@color/voilet_dark</item>
-            <item name="android:statusBarColor">@color/voilet_dark</item>
-            <item name="colorPrimary">@color/voilet_light</item>
-            <item name="colorSecondary">@color/voilet_dark</item>
-        </style>
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme using Material 3 -->
+    <style name="Base.Theme.HisabBook" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/green_500</item>
+        <item name="colorPrimaryVariant">@color/green_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/blue_500</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/green_700</item>
 
+        <!-- Force white background -->
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:colorBackground">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/black</item>
+    </style>
+
+    <style name="Theme.HisabBook" parent="Base.Theme.HisabBook" />
 </resources>

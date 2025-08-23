@@ -26,7 +26,7 @@ class SplashActivity : AppCompatActivity() {
             if (status != null) {
                 startActivity(Intent(this@SplashActivity, MainActivity::class.java))
             } else {
-                startActivity(Intent(this@SplashActivity, LoginActivity::class.java))
+                startActivity(Intent(this@SplashActivity, MainActivity::class.java))
             }
             finish()  // Close Splash screen
         }
