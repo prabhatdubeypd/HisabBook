@@ -44,6 +44,7 @@
                     android:src="@drawable/ic_home"
                     app:tint="@color/nav_icon_tint" />
                 <TextView
+                    android:id="@+id/tvHome"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Home"
@@ -66,6 +67,7 @@
                     android:src="@drawable/ic_chat"
                     app:tint="@color/nav_icon_tint" />
                 <TextView
+                    android:id="@+id/tvChats"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Chats"
@@ -94,6 +96,7 @@
                     android:src="@drawable/ic_insert_chart"
                     app:tint="@color/nav_icon_tint" />
                 <TextView
+                    android:id="@+id/tvStats"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Stats"
@@ -116,6 +119,7 @@
                     android:src="@drawable/ic_person"
                     app:tint="@color/nav_icon_tint" />
                 <TextView
+                    android:id="@+id/tvProfile"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Profile"
@@ -125,13 +129,14 @@
         </LinearLayout>
     </LinearLayout>
 
-    <!-- Center FAB (+) exactly like reference, but violet -->
+    <!-- Center FAB (+) -->
     <com.google.android.material.floatingactionbutton.FloatingActionButton
         android:id="@+id/fabAdd"
         android:layout_width="72dp"
         android:layout_height="72dp"
         android:layout_gravity="bottom|center_horizontal"
         android:layout_marginBottom="42dp"
+        android:contentDescription="TODO"
         android:src="@drawable/ic_add"
         app:tint="@color/white"
         app:backgroundTint="@color/voilet_light"

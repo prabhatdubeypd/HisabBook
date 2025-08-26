@@ -1,8 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">HisabBook</string>
-    <string name="web_client_id">YOUR_WEB_CLIENT_ID_HERE</string>
-    <!-- TODO: Remove or change this placeholder text -->
-    <string name="hello_blank_fragment">Hello blank fragment</string>
-    <string name="cb_help">Help</string>
-    <string name="cb_illustration">Cashbook Illustration</string>
+
+    <!-- Using Android Client ID for now - full ID visible in your console -->
+    <string name="web_client_id">476872889874-up2kd50n6u018ed9c8c3utbu572kgn35.apps.googleusercontent.com</string>
+
+    <string name="supabase_url">https://vqhmuwjizefxahczixxx.supabase.co</string>
+    <string name="supabase_anon_key">eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZxaG11d2ppemVmeGFoY3ppeHh4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDk2NzIzODYsImV4cCI6MjA2NTI0ODM4Nn0.JJKfWjHfhl4OWeOqsyJzjL0Hk5iFbjNl6YOI4BFcHoE</string>
 </resources>

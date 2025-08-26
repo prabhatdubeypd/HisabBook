@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "476872889874",
+    "project_id": "hisabbook-a0af2",
+    "storage_bucket": "hisabbook-a0af2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:476872889874:android:9e89e9a7e82bded5e9aacb",
+        "android_client_info": {
+          "package_name": "com.guruyuknow.hisabbook"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "476872889874-up2kd50n6u018ed9c8c3utbu572kgn35.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.guruyuknow.hisabbook",
+            "certificate_hash": "82022d8fe5b20c4e32ee14c60f564fe400d8d33c"
+          }
+        },
+        {
+          "client_id": "476872889874-e5tn1jiflaj8gs1u50o0b2o5ab0jau97.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAL55bP3ORNodSTlG9kCX2pspBAj0QikGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "476872889874-e5tn1jiflaj8gs1u50o0b2o5ab0jau97.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
